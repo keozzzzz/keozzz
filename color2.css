@@ -1,0 +1,39 @@
+body{
+    margin: 0;
+    background-color: tan;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.nav{
+    font-size: 60px;
+    display: flex;
+    justify-content: center;
+    font-weight: 600;
+    background-color: antiquewhite;
+    
+}
+.container1{
+    display: flex;
+    justify-content: center;
+}
+.container2{
+    display: flex;justify-content: center;
+
+}
+.container3{
+    display: flex;
+    justify-content: center;
+}
+.img{
+    width: 400px;
+    border-radius: 20px;
+}
+.thaitea{
+    margin: 20px;
+    margin-top: 20px;
+}
+.underletters{
+    font-size: 30px;
+}
+.hover{
+    font-size: 20px;
+}

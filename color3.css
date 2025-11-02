@@ -1,0 +1,36 @@
+body{
+    margin: 0;
+}
+.background{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    min-height: 100vh;
+    background-image: url(./ICT.png);
+    -webkit-background-size: cover;
+    background-repeat: no-repeat;
+    background-size: cover;
+    z-index: -1;
+
+}
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 700px;
+
+}
+.drinks{
+    text-decoration: none;
+    font-size: 50px;
+    margin: 20px;
+    color:black;
+    background-color: bisque;
+    padding: 20px;
+    border-radius: 100px;
+}
+.drinks:hover{
+    background-color: black;
+    color: aliceblue;
+}

@@ -1,0 +1,145 @@
+body{
+    margin: 0;
+    background-color: black;
+}
+.background{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    min-height: 100vh;
+    background-image: url(./\ \ copy.jpg);
+    -webkit-background-size: cover;
+    background-repeat: no-repeat;
+    background-size: cover;
+    filter: blur(5px);
+    z-index: -1;
+
+}
+.whole{
+    display:grid;
+ 
+    justify-content: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: 600;
+    color: aliceblue;
+}
+.nav{
+    display: flex;
+    justify-content: space-around;
+}
+.logo{
+    height: 80px;
+    border-radius: 100px;
+}
+.google{
+    margin-right: 20px;
+    text-decoration: none;
+    font-size: 30px;
+    color: green;
+}
+.google:hover{
+    color:green;
+    border: 2px solid rgb(0, 0, 0);
+    border-radius: 100px;
+    padding: 5px;
+    background-color: burlywood;
+}
+.facebook{
+    margin-right: 20px;
+    text-decoration: none;
+    font-size: 30px;
+    color: blue;
+}
+.facebook:hover{
+    color:blue;
+    border: 2px solid rgb(0, 0, 0);
+    border-radius: 100px;
+    padding: 5px;
+    background-color: burlywood;
+}
+.twitter{
+    text-decoration: none;
+    font-size: 30px;
+    color: aqua;
+}
+.twitter:hover{
+    color:cyan;
+    border: 2px solid black;
+    border-radius: 100px;
+    padding: 5px;
+    background-color: burlywood;
+}
+.orsignin{
+    text-decoration: none;
+    font-size: 20px;
+}
+.container1{
+    font-size: 60px;
+    padding-bottom: 20px;
+    color:burlywood;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: 600;
+}
+.Menu{
+    font-size: 60px;
+    padding-bottom: 20px;
+    color: rgb(32, 133, 74);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: 600;
+    text-decoration: none;
+}
+.container2{
+    padding-top: 30px;
+    font-size: 20px;
+    padding-bottom: 20px;
+    padding-left: 30px;
+}
+.container2:hover{
+    color: burlywood;
+}
+.container3{
+    font-size: 20px;
+    padding-bottom: 20px;
+    padding-left: 30px;
+}
+.container3:hover{
+    color: burlywood;
+}
+.container4{
+    font-size: 20px;
+    padding-bottom: 20px;
+    padding-left: 30px;
+}
+.container4:hover{
+    color: burlywood;
+}
+.signup{
+    margin-top: 20px;
+    margin-bottom: 20px;
+    padding-left: 30px;
+}
+.orsignin{
+    padding-left: 50px;
+    color:chartreuse;
+}
+.orsignin:hover{
+    color: burlywood;
+}
+
+.butons{
+    text-decoration: none;
+    color: black;
+    font-size: 40px;
+    background-color: aliceblue;
+    padding: 10px;
+    border-radius: 100px;
+}
+.butons:hover{
+    background-color: aliceblue;
+    color: black;
+}
+.logos{
+    display: flex;
+    margin-top: 10px;
+}
